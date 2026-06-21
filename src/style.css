@@ -1,0 +1,156 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.4;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #4b5563;
+}
+
+.task-form {
+  margin-top: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+}
+
+button {
+  width: fit-content;
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.error-message {
+  min-height: 1.2em;
+  margin: 10px 0;
+  color: #b91c1c;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 10px;
+}
+
+.stats {
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.task-item {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.task-item.is-done {
+  background: #ecfdf5;
+}
+
+.task-title {
+  margin: 0;
+}
+
+.task-meta {
+  margin: 0;
+  color: #6b7280;
+}
+
+.task-tags {
+  margin: 0;
+  color: #334155;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-actions .secondary {
+  background: #ffffff;
+  color: #1f2937;
+  border-color: #6b7280;
+}
+
+.empty-state {
+  border: 1px dashed #9ca3af;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+  color: #4b5563;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+}

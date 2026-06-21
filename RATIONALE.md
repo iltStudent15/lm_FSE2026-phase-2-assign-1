@@ -1,0 +1,9 @@
+# Rationale
+
+This project is intentionally small so I could focus on using TypeScript and modern JavaScript clearly instead of adding extra features. TypeScript improved code quality by forcing me to think about data shape before writing logic. I created a `Task` interface and `TaskStatus`/`FilterMode` union types to model task state. Because function parameters and return values are annotated, I caught mistakes early while coding, especially in event handlers where values come from the DOM as strings. Avoiding `any` made each module easier to reason about and safer to change.
+
+I organized the project into modules by responsibility. `types/task.ts` contains shared types, `utils/task-utils.ts` contains pure business logic, `dom/render.ts` handles rendering, and `dom/events.ts` handles user interaction. `main.ts` connects those modules and holds the current app state. This import/export structure keeps each file small and beginner friendly while still demonstrating ES modules in a practical way.
+
+Vite helped my workflow by giving a fast development loop and simple scripts. I used `npm run dev` during implementation and `npm run build` to confirm production output compiles cleanly. This made it easy to verify that both TypeScript checks and bundling were working.
+
+The JavaScript patterns that helped me most were simple ones I can read quickly. I used destructuring to pull values from each task when rendering, and spread syntax to make updated copies of arrays and objects. I also used array methods like `map`, `filter`, and `forEach` to keep list logic short and clear. For IDs, I used a small closure function so each new task gets the next number. I used template literals to build text for the page. These patterns matched what we learned in class and kept the project easy to follow.
